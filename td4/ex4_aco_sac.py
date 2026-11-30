@@ -1,4 +1,4 @@
-# tp4 exercice 4 : sac a dos avec colonie de fourmis
+# td4 exercice 4 : sac a dos avec colonie de fourmis
 # distance bin zouz objets : d(i, j) = |v_i / p_i - v_j / p_j| + 1
 import random
 

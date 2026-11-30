@@ -1,4 +1,4 @@
-# tp4 exercice 3 : pso pour le maximum de f(x) = -x^2 + 4x, x dans [-5, 5]
+# td4 exercice 3 : pso pour le maximum de f(x) = -x^2 + 4x, x dans [-5, 5]
 # x = position, v = vitesse
 import random
 
